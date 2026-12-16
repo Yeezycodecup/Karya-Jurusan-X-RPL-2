@@ -1,0 +1,24 @@
+body { 
+    background-image: url('/img/open.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     overflow-x: hidden;
+    padding: 380px 0px;
+}
+.back {
+    color: rgb(101, 21, 21);
+    
+    border-radius: 10px;
+    
+}
+ .tombol {
+    display: inline-block;
+    padding: 20px 50px;
+    background: #5c0b0b;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+
+ }
+  
